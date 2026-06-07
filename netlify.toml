@@ -1,0 +1,15 @@
+# Netlify configuration file for The Pallu Stories
+# This ensures successful seamless build on Netlify out of the-box
+
+[build]
+  # Commands to run in order to build your project
+  command = "npm run build"
+  
+  # Directory where compiled static files are generated
+  publish = "dist"
+
+# Redirect rules to handle Single Page Application (SPA) routing correctly
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

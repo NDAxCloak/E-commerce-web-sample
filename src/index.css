@@ -1,0 +1,62 @@
+/*
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-luxury-beige: #0c0c0c;
+  --color-luxury-sand: #181818;
+  --color-luxury-charcoal: #e5e5e5;
+  --color-luxury-gold: #d4af37;
+  --color-luxury-gold-dark: #fde68a;
+  
+  --color-luxury-muted: #a3a3a3;
+  --color-luxury-border: rgba(255, 255, 255, 0.08);
+  --color-luxury-border-strong: rgba(255, 255, 255, 0.15);
+  --color-luxury-card: #121212;
+}
+
+/* Custom global styling for smooth transitions and fine micro-interactions */
+body {
+  background-color: #0c0c0c;
+  color: #e5e5e5;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Clear focus outlines for elegant accessibility */
+*:focus-visible {
+  outline: 2px solid var(--color-luxury-gold);
+  outline-offset: 4px;
+}
+
+/* Fine-tuned scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-luxury-gold);
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(212, 175, 55, 0.2);
+  color: #fde68a;
+}

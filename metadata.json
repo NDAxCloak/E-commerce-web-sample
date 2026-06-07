@@ -1,0 +1,6 @@
+{
+  "name": "The Pallu Stories",
+  "description": "An elegant, premium curation of traditional handwoven sarees, handcrafted custom jewelry, and ethnic lifestyle accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
